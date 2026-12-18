@@ -158,10 +158,13 @@ export const site = {
         name: 'Kubernetes Fury Distribution',
         tag: 'Kubernetes · CNCF Ecosystem',
         description:
-          'Open-source enterprise Kubernetes distribution maintained during my time at SIGHUP, powering production clusters across cloud, virtualized, and bare-metal environments.',
+          'Open-source enterprise Kubernetes distribution (now SIGHUP Distribution) maintained during my time at SIGHUP, powering production clusters across cloud, virtualized, and bare-metal environments.',
         details: [
-          'Extended core distribution modules, standardized cloud-native tooling integrations, and automated provisioning pipelines.',
+          'Extended core distribution modules across networking, logging, monitoring, and policy layers.',
+          'Standardized cloud-native tooling integrations and automated cluster provisioning pipelines.',
         ],
+        url: 'https://github.com/sighupio/distribution',
+        urlLabel: 'View on GitHub',
       },
     ] satisfies ProjectItem[],
   },
