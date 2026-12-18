@@ -698,7 +698,7 @@ a {
     font-size: 0.85rem;
   }
 
-  .nav-hide-mobile {
+  .nav-links a.nav-hide-mobile {
     display: none;
   }
 
