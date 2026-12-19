@@ -24,9 +24,14 @@ const { title = site.meta.title, description = site.meta.description } = Astro.p
     <meta property="og:url" content={site.meta.url} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={`${site.meta.url}/og.png`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={title} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`${site.meta.url}/og.png`} />
 
     <link
       rel="preload"
@@ -54,11 +59,19 @@ const { title = site.meta.title, description = site.meta.description } = Astro.p
       (function () {
         var btn = document.getElementById('theme-toggle');
         if (!btn) return;
+        function sync(theme) {
+          var isDark = theme === 'dark';
+          btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+          btn.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+          btn.setAttribute('title', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+        }
+        var root = document.documentElement;
+        sync(root.getAttribute('data-theme') || 'light');
         btn.addEventListener('click', function () {
-          var root = document.documentElement;
           var current = root.getAttribute('data-theme') || 'light';
           var next = current === 'dark' ? 'light' : 'dark';
           root.setAttribute('data-theme', next);
+          sync(next);
           try {
             localStorage.setItem('theme', next);
           } catch (e) {}
