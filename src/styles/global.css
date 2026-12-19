@@ -250,17 +250,39 @@ a {
   border-bottom: 1px solid var(--border);
 }
 
+.hero-intro {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.hero-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 62% 28%;
+  border: 2px solid var(--border);
+  flex-shrink: 0;
+  background: var(--surface);
+}
+
+.hero-identity {
+  min-width: 0;
+}
+
 .hero h1 {
-  margin: 0 0 12px;
-  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  margin: 0 0 8px;
+  font-size: clamp(2.1rem, 4.6vw, 3.3rem);
   font-weight: 600;
   line-height: 1.06;
   letter-spacing: -0.03em;
 }
 
 .hero-role {
-  margin: 0 0 20px;
-  font-size: clamp(1.1rem, 2.2vw, 1.3rem);
+  margin: 0;
+  font-size: clamp(1.05rem, 2.1vw, 1.25rem);
   font-weight: 500;
   color: var(--accent-text);
 }
@@ -704,6 +726,18 @@ a {
 
   .hero {
     padding: 48px 0 40px;
+  }
+
+  .hero-intro {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+
+  .hero-avatar {
+    width: 80px;
+    height: 80px;
   }
 
   .section {

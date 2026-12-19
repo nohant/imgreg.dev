@@ -64,11 +64,24 @@ const year = new Date().getFullYear();
   <main id="main">
     <section id="top" class="hero">
       <div class="container">
-        <h1>{site.hero.name}</h1>
-        <p class="hero-role">
-          {site.hero.role}
-          <span class="role-location"> · {site.hero.location}</span>
-        </p>
+        <div class="hero-intro">
+          <img
+            class="hero-avatar"
+            src={site.hero.avatar}
+            alt={site.hero.avatarAlt}
+            width="96"
+            height="96"
+            loading="eager"
+            decoding="async"
+          />
+          <div class="hero-identity">
+            <h1>{site.hero.name}</h1>
+            <p class="hero-role">
+              {site.hero.role}
+              <span class="role-location"> · {site.hero.location}</span>
+            </p>
+          </div>
+        </div>
         <p class="hero-tagline">{site.hero.tagline}</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href={site.hero.links[0].href}>
