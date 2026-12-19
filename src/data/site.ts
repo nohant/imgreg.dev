@@ -38,7 +38,7 @@ export const site = {
   hero: {
     name: 'Alessandro Gregori',
     handle: 'imgreg.dev',
-    avatar: '/avatar.jpg',
+    avatar: '/avatar.webp',
     avatarAlt: 'Alessandro Gregori taking a photo',
     role: 'Hands-on Cloud, Kubernetes & DevSecOps Lead',
     location: 'Milan, Italy',

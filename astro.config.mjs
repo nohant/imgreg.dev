@@ -4,6 +4,6 @@ export default defineConfig({
   site: 'https://imgreg.dev',
   output: 'static',
   build: {
-    inlineStylesheets: 'auto',
+    inlineStylesheets: 'always',
   },
 });
