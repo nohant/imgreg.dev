@@ -273,7 +273,11 @@ const year = new Date().getFullYear();
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>© {year} {site.hero.name}</span>
-      <span class="footer-mono">{site.meta.domain} · built with Astro</span>
+      <div class="footer-meta">
+        <a class="footer-link" href="/privacy">Privacy</a>
+        <span aria-hidden="true">·</span>
+        <span class="footer-mono">{site.meta.domain} · built with Astro</span>
+      </div>
     </div>
   </footer>
 </BaseLayout>
